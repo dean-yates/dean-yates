@@ -1,10 +1,8 @@
 # Hi, I'm Dean
 
-I build businesses by treating them as systems: understand the inputs, measure what comes out, then fix what the numbers say is broken.
+I started as an engineer in the Royal Navy, working on Harrier jets, then spent years offshore as a marine engineer. I moved into the Marketing industry in 2014 and founded [Run The Numbers®](https://rtn.digital) in 2023, a specialist Google Ads and paid search company built around honest measurement and AdTech.
 
-I started as an engineer in the Royal Navy, working on Harrier jets, then spent years offshore as a marine engineer. I moved into the Marketing industry in 2014 and founded [Run The Numbers®](https://rtn.digital) in 2023, a specialist Google Ads and paid search company built around honest measurement and senior people doing the work.
-
-I'm also building [SKULayer](https://skulayer.com), an agent-ready product data layer for ecommerce. It audits and improves product feeds for Google Shopping and Meta, with every change previewed before it goes live.
+I'm also building [SKULayer](https://skulayer.com), a product data layer for agentic commerce. It audits and improves product feeds for Google Shopping and Meta, with every change previewed before it goes live.
 
 Most of my work sits where advertising, product data and AI-assisted operations meet.
 
